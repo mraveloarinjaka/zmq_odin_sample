@@ -1,0 +1,8 @@
+{
+    "collections": [
+        {
+            "name": "libs",
+            "path": "libs"
+        }
+    ]
+}
